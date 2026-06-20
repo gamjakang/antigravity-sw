@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>선물 추천 마법사 | AI Gift Wizard</title>
+  <meta name="description" content="맞춤형 질문을 통해 최적의 브랜드와 선물을 골라주는 프리미엄 선물 추천 서비스">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Floating background glowing bubbles -->
+  <div class="glow-container">
+    <div class="glow-circle glow-1"></div>
+    <div class="glow-circle glow-2"></div>
+  </div>
+
+  <div class="app-container">
+    <header>
+      <h1>선물 추천 마법사</h1>
+      <div class="progress-container">
+        <div class="step-indicator" id="step-indicator">Step 1 of 10</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Wizard Step content dynamic placeholder -->
+      <div class="step-content" id="step-content-root">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </main>
+
+    <footer>
+      <div class="nav-buttons" id="nav-container">
+        <button class="btn btn-secondary" id="btn-back" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          이전
+        </button>
+        <button class="btn btn-primary" id="btn-next" disabled>
+          다음
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Load Database and Application logic -->
+  <script src="gift-data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
